@@ -1,0 +1,32 @@
+{
+  "repo_name": "fictional-shop-analytics",
+  "description": "Fictional sample repository manifest for showcase verification",
+  "topics": [],
+  "default_branch": "master",
+  "has_readme": true,
+  "readme_length_chars": 120,
+  "readme_sections": ["Overview"],
+  "has_license": false,
+  "has_gitignore": true,
+  "has_ci": false,
+  "committed_node_modules": true,
+  "committed_binaries": [
+    { "path": "assets/model.bin", "size_bytes": 41943040 }
+  ],
+  "large_files": [
+    { "path": "assets/model.bin", "size_bytes": 41943040 }
+  ],
+  "expected_findings": [
+    { "code": "NO_LICENSE", "severity": "High", "deduction": 15 },
+    { "code": "COMMITTED_NODE_MODULES", "severity": "High", "deduction": 12 },
+    { "code": "COMMITTED_BINARY", "severity": "High", "deduction": 10 },
+    { "code": "README_STUB", "severity": "High", "deduction": 10 },
+    { "code": "LARGE_FILE", "severity": "Medium", "deduction": 6 },
+    { "code": "NO_CI", "severity": "Medium", "deduction": 6 },
+    { "code": "NO_TOPICS", "severity": "Medium", "deduction": 5 },
+    { "code": "README_MISSING_SECTIONS", "severity": "Medium", "deduction": 5 },
+    { "code": "DEFAULT_BRANCH_NOT_MAIN", "severity": "Low", "deduction": 3 }
+  ],
+  "expected_score": 28,
+  "expected_verdict": "FAIL"
+}
